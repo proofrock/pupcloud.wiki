@@ -42,4 +42,8 @@ As a commandline switch & matching env var.
 
 # Docker/distribution
 
-...to be filled up...
+# Long term
+
+### Ability to merge roots [#38]
+
+Select more than one root, and display them in the same interface/tree.
