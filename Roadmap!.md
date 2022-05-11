@@ -2,6 +2,8 @@ This message will contain all the feature requests I received (thanks!!), with a
 
 **Note** Currently I'm wrapping up things at work, as I am taking some off period. So please excuse me for a little while, starting from June 22 I should be able to dedicate more time to this project.
 
+**Note2** The ordering is not indicative of any priority.
+
 # UI improvements
 
 ### Share single files [#28]
@@ -25,6 +27,10 @@ For example when indexing a large network drive.
 Enough said.
 
 # Backend/CLI improvements
+
+### Prefetch/cache subtree composition [#40]
+
+If a commandline switch/env var (`--prefetch`?) is specified, preload all the subtree of a root. If the reload button in the UI is pushed, then, the folder is actually reloaded.
 
 # General improvements
 
