@@ -1,5 +1,25 @@
-This wiki page will list all the feature requests I got (thanks!), with a brief description and a pointer to the discussion(s) that lead to them.
+This message will contain all the feature requests I received (thanks!!), with a brief description and pointers to the discussion that generated them.
 
 **Note** Currently I'm wrapping up things at work, as I am taking some off period. So please excuse me for a little while, starting from June 22 I should be able to dedicate more time to this project.
 
+# UI improvements
 
+### Share single files [#28]
+
+Be able to share not only a folder but also a single file.
+
+### Share command not in the toolbar but in the details/operations dialog [#28]
+
+For greater convenience.
+
+# Backend/CLI improvements
+
+# General improvements
+
+### Folder sizes [#27]
+
+Put a small button in the "details" dialog of a folder; if you press it, it calculates the size of the folder tree. There should also be a way to authorize "heavy" operations on the server (like this or thumbnails), so that people don't DDOS your poor server.
+
+# Docker/distribution
+
+...to be filled up...
