@@ -16,6 +16,10 @@ For greater convenience.
 
 Simple visualization, but a nice customization capability.
 
+### Spinner when waiting for long operations [#33]
+
+For example when indexing a large network drive.
+
 # Backend/CLI improvements
 
 # General improvements
