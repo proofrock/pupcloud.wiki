@@ -12,6 +12,10 @@ Be able to share not only a folder but also a single file.
 
 For greater convenience.
 
+### Provide a logo for the auth dialog [#32]
+
+Simple visualization, but a nice customization capability.
+
 # Backend/CLI improvements
 
 # General improvements
