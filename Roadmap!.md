@@ -8,7 +8,7 @@ This message will contain all the feature requests I received (thanks!!), with a
 
 Be able to share not only a folder but also a single file.
 
-### Share command not in the toolbar but in the details/operations dialog [#28]
+### Share file/folder from the details/operations dialog [#28]
 
 For greater convenience.
 
