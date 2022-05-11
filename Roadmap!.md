@@ -26,6 +26,10 @@ For example when indexing a large network drive.
 
 Enough said.
 
+### Parameter to avoid preview for videos [#42]
+
+To reduce strain on the server. Download only and "watch at home".
+
 # Backend/CLI improvements
 
 ### Prefetch/cache subtree composition [#40]
