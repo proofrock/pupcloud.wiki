@@ -30,7 +30,7 @@ Enough said.
 
 To reduce strain on the server. Download only and "watch at home".
 
-### Parameter to hide ownership and permission info [#31]
+### Parameter to hide ownership and permission info [#31, #36]
 
 CLI parameter, env var and switch in the sharing options to hide owner, group and permissions display for a file/dir. For privacy.
 
