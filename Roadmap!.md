@@ -28,6 +28,10 @@ For example when indexing a large network drive.
 
 Put a small button in the "details" dialog of a folder; if you press it, it calculates the size of the folder tree. There should also be a way to authorize "heavy" operations on the server (like this or thumbnails), so that people don't DDOS your poor server.
 
+### Multiple downloads/Folder download [#34]
+
+By zipping the contents, like (among others) Google Drive does.
+
 # Docker/distribution
 
 ...to be filled up...
