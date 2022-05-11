@@ -30,9 +30,9 @@ Enough said.
 
 To reduce strain on the server. Download only and "watch at home".
 
-### Parameter to hide ownership and permission info [#31, #36]
+### Parameter to show ownership and permission info for items [#31, #36]
 
-CLI parameter, env var and switch in the sharing options to hide owner, group and permissions display for a file/dir. For privacy.
+Hide by default the information. Give the ability to show them with a CLI parameter/env var/switch in the sharing options. For privacy.
 
 # Backend/CLI improvements
 
