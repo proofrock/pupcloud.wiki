@@ -36,6 +36,10 @@ Put a small button in the "details" dialog of a folder; if you press it, it calc
 
 By zipping the contents, like (among others) Google Drive does.
 
+### Parameter to select grid/list view [#39]
+
+As a commandline switch & matching env var.
+
 # Docker/distribution
 
 ...to be filled up...
