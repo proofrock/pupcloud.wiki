@@ -20,6 +20,10 @@ Simple visualization, but a nice customization capability.
 
 For example when indexing a large network drive.
 
+### Dark mode [#35]
+
+Enough said.
+
 # Backend/CLI improvements
 
 # General improvements
