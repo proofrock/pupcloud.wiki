@@ -61,3 +61,20 @@ As a commandline switch & matching env var.
 ### Ability to merge roots [[#38](https://github.com/proofrock/pupcloud/issues/38)]
 
 Select more than one root, and display them in the same interface/tree.
+
+---
+
+To integrate:
+
+    Search function
+    Filtering of .dotfiles
+    Management of "special" cases (read-only files...)
+    Optimization for mobile
+        Swipe in preview mode
+    Multiple selection & file ops
+    Special password for Readonly mode
+    Multiple file upload
+    File-level sharing
+    Thumbnails generation
+    I18n
+    Theming
